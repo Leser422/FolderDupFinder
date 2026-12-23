@@ -1,0 +1,4 @@
+# 编译出来的程序放在 Releases 页面，不放进源码
+*.exe
+*.pdb
+_test_tmp/
